@@ -1,0 +1,13 @@
+##gff-version 3
+scaf1	s	exon	1	99	.	+	.	Parent=g1
+scaf1	s	exon	210	336	.	+	.	Parent=g1
+scaf1	s	exon	414	550	.	+	.	Parent=g1
+scaf1	s	exon	751	882	.	-	.	Parent=g2
+scaf1	s	exon	955	1102	.	-	.	Parent=g2
+scaf1	s	exon	1191	1320	.	-	.	Parent=g2
+scaf2	s	exon	1	141	.	+	.	Parent=g3
+scaf2	s	exon	262	405	.	+	.	Parent=g3
+scaf2	s	exon	471	577	.	+	.	Parent=g3
+scaf2	s	exon	778	864	.	-	.	Parent=g4
+scaf2	s	exon	948	1083	.	-	.	Parent=g4
+scaf2	s	exon	1187	1285	.	-	.	Parent=g4

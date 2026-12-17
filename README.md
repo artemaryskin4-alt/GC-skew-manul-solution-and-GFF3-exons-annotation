@@ -1,0 +1,18 @@
+# Репозиторий с учебными задачами для зачёта по основам программирования на Python.
+
+## Структура
+
+- `GC-skew-manul/` — задача о GC-skew митохондриального генома манула (*Otocolobus manul*).
+- `Annotation GFF3/` — задача об аннотации в формате GFF3.
+
+## GC-skew
+
+Скрипт на Python для поиска окна с максимальным по модулю GC-skew.
+Подробности — в `GC-skew-manul/README.md`.
+
+## Запуск
+
+```bash
+cd GC-skew-manul
+python gc_skew-manul_task_1.ipynb
+```
