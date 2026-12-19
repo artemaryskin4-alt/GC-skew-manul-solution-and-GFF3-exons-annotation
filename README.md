@@ -7,8 +7,8 @@
 
 ## GC-skew
 
-Скрипт на Python для поиска окна с максимальным по модулю GC-skew.
-Подробности — в `GC-skew-manul/README.md`.
+Скрипт на Python для поиска окна с максимальным по модулю GC-skew и аннотации GFF3-файла
+Подробности — в `GC-skew-manul/README.md` и в `Annotation-GFF3/README.md`
 
 ## Запуск
 
