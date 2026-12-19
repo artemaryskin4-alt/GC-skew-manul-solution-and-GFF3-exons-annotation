@@ -15,4 +15,6 @@
 ```bash
 cd GC-skew-manul
 python gc_skew-manul_task_1.ipynb
+cd Annotation-GFF3
+python GFF3_annotation_task_2.ipynb
 ```
